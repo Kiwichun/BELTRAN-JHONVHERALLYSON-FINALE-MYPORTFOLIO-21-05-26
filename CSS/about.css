@@ -1,0 +1,95 @@
+.about {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 100px;
+    flex-wrap: wrap;
+    margin-top: -170px;
+}
+
+.about-image {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.about-image img {
+    max-width: 600px;
+    max-height: 600px;
+    object-fit: contain;
+    display: block;
+}
+
+.about-text {
+    max-width: 650px;
+}
+
+.about-text h1 {
+    font-size: 60px;
+    margin-bottom: 20px;
+}
+
+.about-text p {
+    margin-bottom: 35px;
+    line-height: 1.9;
+    color: #D1D5DB;
+}
+
+.skill-bar {
+    margin-bottom: 30px;
+}
+
+.skill-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+}
+
+.skill-header span {
+    font-size: 17px;
+    font-weight: 600;
+}
+
+.range-wrap {
+    position: relative;
+    width: 100%;
+}
+
+.skill-range {
+    width: 100%;
+    height: 8px;
+    appearance: none;
+    -webkit-appearance: none;
+    border-radius: 20px;
+    outline: none;
+    cursor: pointer;
+    background: #EDECEC;
+}
+
+.skill-range::-webkit-slider-thumb {
+    width: 20px;
+    height: 20px;
+    margin-top: -6px;
+    border-radius: 50%;
+    -webkit-appearance: none;
+    background: #1F293B;
+    border: 3px solid #00FFFF;
+    cursor: pointer;
+    box-sizing: border-box;
+}
+
+.skill-range::-moz-range-thumb {
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background: #1F293B;
+    border: 3px solid #00FFFF;
+    cursor: pointer;
+}
+
+.skill-range::-moz-range-track {
+    height: 8px;
+    border-radius: 20px;
+    background: #EDECEC;
+}

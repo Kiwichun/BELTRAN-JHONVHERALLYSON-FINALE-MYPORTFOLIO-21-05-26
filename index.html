@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Portfolio</title>
+
+    <link rel="icon" type="image/png" href="Images/JV_Logo.png">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <script src="https://kit.fontawesome.com/4c729db828.js" crossorigin="anonymous"></script>
+
+    <link rel="stylesheet" href="CSS/global.css">
+    <link rel="stylesheet" href="CSS/navbar.css">
+    <link rel="stylesheet" href="CSS/home.css">
+    <link rel="stylesheet" href="CSS/about.css">
+    <link rel="stylesheet" href="CSS/skills.css">
+    <link rel="stylesheet" href="CSS/projects.css">
+    <link rel="stylesheet" href="CSS/feedback.css">
+    <link rel="stylesheet" href="CSS/contact.css">
+    <link rel="stylesheet" href="CSS/responsive.css">
+</head>
+
+<body>
+
+    <div id="nav"></div>
+    <div id="body"></div>
+    <div id="footer"></div>
+
+    <script src="JavaScript/navbar.js"></script>
+    <script src="JavaScript/scroll.js"></script>
+    <script src="JavaScript/script.js"></script>
+
+    <script>
+        async function loadSection(id, file) {
+            const res = await fetch(file);
+            document.getElementById(id).innerHTML = await res.text();
+
+            if (id === "body") {
+                if (typeof initPortfolioScripts === "function") {
+                    initPortfolioScripts();
+                }
+            }
+        }
+
+        loadSection("nav", "nav.html");
+        loadSection("body", "body.html");
+        loadSection("footer", "footer.html");
+    </script>
+
+</body>
+
+</html>

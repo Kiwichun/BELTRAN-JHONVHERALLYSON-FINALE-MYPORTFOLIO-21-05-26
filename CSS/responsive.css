@@ -1,0 +1,47 @@
+@media (max-width: 1200px) {
+    .skills-container,
+    .projects-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 992px) {
+    .home,
+    .about {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .feedback-container {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
+@media (max-width: 768px) {
+    .nav-links {
+        display: none;
+    }
+
+    .home-text h1 {
+        font-size: 60px;
+    }
+
+    .section-title {
+        font-size: 45px;
+    }
+
+    .skills-container,
+    .projects-container {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-box {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .contact-box input {
+        width: 100%;
+    }
+}
